@@ -1,0 +1,11 @@
+{
+  "version": "latest",
+  "pixelId": "69358271bd721607da16acd5",
+  "tracking": {
+    "utm_source": true,
+    "utm_medium": true,
+    "utm_campaign": true,
+    "utm_content": true,
+    "utm_term": true
+  }
+}
